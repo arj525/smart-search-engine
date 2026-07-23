@@ -1,0 +1,9 @@
+The Evolution of Cryptography: From Enigma to Blockchain
+
+Cryptography, the art of writing and solving codes, has a long history of protecting sensitive information. From ancient Caesar ciphers to modern encryption standards, the battle between code makers (cryptographers) and code breakers (cryptanalysts) has shaped historical events and technological progress.
+
+During World War II, the German military relied on the Enigma machine, an electromechanical rotor machine, to encrypt communications. The breaking of the Enigma code by Alan Turing and his team at Bletchley Park is widely regarded as a pivotal milestone that shortened the war and laid the foundations for modern computer science.
+
+In the digital age, cryptography evolved from symmetric systems (where sender and receiver share a secret key) to asymmetric or public-key cryptography. The RSA algorithm, named after Rivest, Shamir, and Adleman, uses mathematical properties of prime numbers to secure internet communications, enabling safe online shopping, banking, and data transmission.
+
+Today, cryptography is the foundation of blockchain technology. Blockchains secure transaction ledgers using cryptographic hashing functions, public-private key pairs, and digital signatures. This decentralized architecture ensures data integrity and trust without relying on central authorities.

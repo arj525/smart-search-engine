@@ -1,0 +1,17 @@
+1)https://db.apache.org/derby/derby_downloads.html#For+Java+8+and+Higher
+
+2)https://archive.apache.org/dist/hive/hive-3.1.2/s
+
+3)https://1drv.ms/f/s!ArSg3Xpur4Grmw0SDqW0g44T7HYU?e=wDsoBn
+
+
+4-reference video windows 
+https://youtu.be/CRX6OOUFxyQ?si=DkxjgNrzIk8U-nB5
+
+5- reference video ubuntu
+https://youtu.be/bV9ekbm4EKg?si=53jUSvSGomA02bop
+
+
+
+INSTALLATION DOCUMENT:
+https://apsaggu.wordpress.com/2023/07/23/installing-apache-hive-on-windows-11/

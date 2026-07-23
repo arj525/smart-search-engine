@@ -1,0 +1,9 @@
+Artificial Intelligence and the Future of Computing
+
+Artificial Intelligence (AI) has emerged as one of the most transformative technologies of the 21st century. At its core, AI involves creating computer systems capable of performing tasks that typically require human intelligence, such as visual perception, speech recognition, decision-making, and language translation.
+
+Machine learning, a subset of AI, focuses on building systems that learn from data and improve their performance over time without explicit programming. Deep learning, which utilizes multi-layered artificial neural networks, has driven recent breakthroughs in computer vision and natural language processing (NLP). Large Language Models (LLMs) can now generate human-like text, write code, and assist with complex reasoning tasks.
+
+However, the rapid advancement of AI also raises significant ethical and societal questions. Concerns about algorithmic bias, data privacy, intellectual property rights, and potential job displacement are actively debated by developers, policymakers, and ethicists. 
+
+As we look to the future, the integration of AI into healthcare, education, climate science, and software engineering promises to accelerate human capability, provided we develop and deploy these systems responsibly.

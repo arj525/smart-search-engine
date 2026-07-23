@@ -1,0 +1,9 @@
+Macroeconomics: Understanding Inflation and Monetary Policy
+
+Macroeconomics studies the behavior and performance of an economy as a whole, focusing on aggregate measures like Gross Domestic Product (GDP), unemployment rates, and inflation. Understanding these variables helps governments and central banks design economic policies that promote growth and stability.
+
+Inflation is the general increase in prices and fall in the purchasing value of money over time. It can be driven by demand-pull factors (when demand for goods and services outstrips supply) or cost-push factors (when the cost of production inputs, like labor or raw materials, rises). While mild inflation is normal in growing economies, high or unpredictable inflation erodes wages and destabilizes markets.
+
+Central banks, such as the Federal Reserve, use monetary policy to manage inflation and maintain stable employment. The primary tool of monetary policy is adjusting target interest rates. By raising interest rates, central banks make borrowing more expensive, slowing down spending and investment to cool off inflation.
+
+Conversely, during economic recessions, central banks lower interest rates to encourage borrowing and stimulate spending. Balancing these tools is a complex process, as policies aimed at reducing inflation can slow down economic growth and potentially lead to job losses.

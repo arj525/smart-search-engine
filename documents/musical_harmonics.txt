@@ -1,0 +1,9 @@
+Musical Acoustics: Harmonics and the Physics of Sound
+
+Music is an artistic expression, but it is also governed by the physical laws of acoustics. Sound is created when a vibrating object, such as a guitar string or a vocal cord, creates pressure waves that travel through the air and are detected by our ears.
+
+The fundamental frequency of a sound wave determines its pitch—how high or low we perceive a note to be. However, musical instruments rarely produce a pure sine wave at a single frequency. Instead, they produce a complex sound consisting of the fundamental frequency alongside secondary vibrations known as harmonics or overtones.
+
+Harmonics are integer multiples of the fundamental frequency. For example, if a string vibrates at a fundamental frequency of 110 Hz (an A note), its harmonics will vibrate at 220 Hz, 330 Hz, 440 Hz, and so on. The combination and relative strength of these harmonics create the unique timber or tone quality of each musical instrument, allowing us to distinguish a violin from a flute playing the exact same pitch.
+
+Understanding musical harmonics is also crucial for tuning instruments, designing concert halls, and developing audio synthesizer software. By synthesizing different combinations of harmonic frequencies, electronic keyboards can recreate the complex sounds of acoustic instruments or create entirely new musical textures.
